@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-12-04",
   "teams": {
     "WYC": {
       "name": "Wycombe Abbey",
@@ -84,7 +84,7 @@
       "matches": [
         { "home": "BAS", "away": "DIN", "score": null },
         { "home": "WAH", "away": "WLI", "score": null },
-        { "home": "WBO", "away": "WYC", "score": null }
+        { "home": "WBO", "away": "WYC", "score": [2, 4] }
       ],
       "bye": "HIS"
     },
@@ -167,13 +167,13 @@
   ],
   "players": {
     "WYC": [
-      { "name": "Paul", "apps": 3, "goals": 5, "assists": 1, "cleanSheets": 0 },
+      { "name": "Paul", "apps": 4, "goals": 8, "assists": 1, "cleanSheets": 0 },
       { "name": "Connaire", "apps": 3, "goals": 1, "assists": 0, "cleanSheets": 1 },
       { "name": "Andrew", "apps": 3, "goals": 1, "assists": 1, "cleanSheets": 2 },
       { "name": "Goran", "apps": 2, "goals": 1, "assists": 0, "cleanSheets": 1 },
       { "name": "Todd", "apps": 1, "goals": 0, "assists": 0, "cleanSheets": 0 },
       { "name": "Aiden", "apps": 3, "goals": 0, "assists": 1, "cleanSheets": 2 },
-      { "name": "ZZ", "apps": 2, "goals": 0, "assists": 0, "cleanSheets": 0 },
+      { "name": "ZZ", "apps": 3, "goals": 1, "assists": 0, "cleanSheets": 0 },
       { "name": "Zhang", "apps": 2, "goals": 0, "assists": 2, "cleanSheets": 0 },
       { "name": "Meng", "apps": 3, "goals": 0, "assists": 0, "cleanSheets": 2 },
       { "name": "Simon", "apps": 2, "goals": 0, "assists": 0, "cleanSheets": 2 },
