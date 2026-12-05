@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "teams": {
     "WYC": {
       "name": "Wycombe Abbey",
@@ -192,12 +192,14 @@
       { "name": "Harvey", "goals": 1 }
     ],
     "WBO": [
-      { "name": "Andrew", "goals": 1 }
+      { "name": "Andrew", "goals": 1 },
+      { "name": "Ebon", "goals": 2 },
+      { "name": "Sean", "assists": 2 }
     ]
   },
   "playerNotes": {
     "BAS": "Goalscorers only so far. Full squad, appearances and assists to come.",
     "WLI": "Goalscorers only so far. Full squad, appearances and assists to come.",
-    "WBO": "Goalscorers only so far. Full squad, appearances and assists to come."
+    "WBO": "Goalscorers and assists only so far. Full squad and appearances to come."
   }
 }
