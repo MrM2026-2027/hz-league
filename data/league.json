@@ -84,7 +84,7 @@
       "matches": [
         { "home": "BAS", "away": "DIN", "score": [1, 0], "forfeit": true },
         { "home": "WAH", "away": "WLI", "score": null },
-        { "home": "WBO", "away": "WYC", "score": [2, 4] }
+        { "home": "WBO", "away": "WYC", "score": [2, 4], "date": "2026-12-04", "photo": "img/matches/2026-12-04-wbo-wyc.jpg", "caption": "Wellington Boots and Wycombe Abbey after the final whistle" }
       ],
       "bye": "HIS"
     },
