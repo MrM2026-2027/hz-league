@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="HZ League">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <header class="hero band">
@@ -34,7 +34,7 @@
   </div>
 </header>
 <nav class="crests" id="crests" aria-label="Clubs"></nav>
-<nav class="tabs" aria-label="Sections"><a href="#table" data-v="table">Table</a><a href="#fixtures" data-v="fixtures">Fixtures</a><a href="#awards" data-v="awards">Awards</a></nav>
+<nav class="tabs" aria-label="Sections"><a href="#table" data-v="table">Table</a><a href="#fixtures" data-v="fixtures">Fixtures</a><a href="#awards" data-v="awards">Awards</a><a href="#gallery" data-v="gallery">Gallery</a></nav>
 <main class="wrap">
   <section class="band view" id="table-sec" data-view="table">
     <h2>League table</h2>
@@ -59,11 +59,16 @@
     <p class="sub">Worked out from the league table. Ties are split by games played.</p>
     <div class="awg" id="team-awards"></div>
   </section>
+  <section class="band view" id="gal-sec" data-view="gallery">
+    <h2>Gallery</h2>
+    <p class="sub" id="gal-sub"></p>
+    <div class="galg" id="gallery"></div>
+  </section>
 </main>
 <footer><img src="img/hangzhou.webp" alt=""><span>Hangzhou Schools Staff Football League · 2026–27. Fixtures from the official HSSFL fixture list; results and player stats from the league and clubs.</span></footer>
 <div class="sheet mview" id="mview" role="dialog" aria-modal="true" aria-label="Match photo"><div class="bd" data-mclose></div><div class="mpanel" id="mpanel"></div></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Club details"><div class="bd" data-close></div><div class="panel" id="panel"></div></div>
 
-<script src="app.js?v=11" defer></script>
+<script src="app.js?v=12" defer></script>
 </body>
 </html>

@@ -209,9 +209,16 @@ function match(k) {
 }
 function mclose() { $('mview').classList.remove('on'); if (!open) document.body.style.overflow = ''; }
 
+// ---------- gallery ----------
+function gallery() {
+  const P = M.filter(m => m.ph).sort((x, y) => y.d.localeCompare(x.d) || y.gw - x.gw);
+  $('gallery').innerHTML = P.length ? P.map(m => { const r = res(m); return `<figure class="gal"><figcaption><span>${T[m.h].n} ${r ? r[0] + '–' + r[1] : 'v'} ${T[m.a].n}</span><small>Gameweek ${m.gw} · ${fd(m.d, {day: 'numeric', month: 'short', year: 'numeric'})}</small></figcaption><button data-m="${m.k}" aria-label="Open photo: ${T[m.h].n} v ${T[m.a].n}"><img src="${m.ph}" alt="${esc(m.cap || T[m.h].n + ' v ' + T[m.a].n)}" loading="lazy"></button></figure>`; }).join('') : '<p class="sub">No photos yet.</p>';
+  $('gal-sub').textContent = `${P.length} photo${P.length == 1 ? '' : 's'}, newest first. Tap a photo to see it full size.`;
+}
+
 // ---------- views & events ----------
 function view() {
-  const v = ['table', 'fixtures', 'awards'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'table';
+  const v = ['table', 'fixtures', 'awards', 'gallery'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'table';
   document.querySelectorAll('.view').forEach(x => x.hidden = x.dataset.view != v);
   document.querySelectorAll('.tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v == v ? 'page' : 'false'));
 }
@@ -234,5 +241,5 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key != 'Escape') return; if ($('mview').classList.contains('on')) mclose(); else if (open) close(); });
 addEventListener('hashchange', view);
-view(); render(); awards();
+view(); render(); awards(); gallery();
 })();
