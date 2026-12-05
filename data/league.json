@@ -82,7 +82,7 @@
       "gameweek": 4,
       "date": "2026-11-27",
       "matches": [
-        { "home": "BAS", "away": "DIN", "score": null },
+        { "home": "BAS", "away": "DIN", "score": [1, 0], "forfeit": true },
         { "home": "WAH", "away": "WLI", "score": null },
         { "home": "WBO", "away": "WYC", "score": [2, 4] }
       ],
