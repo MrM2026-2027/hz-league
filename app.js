@@ -16,7 +16,7 @@ const T = {};
 for (const [id, t] of Object.entries(D.teams)) T[id] = {n: t.name, s: t.short, c: t.colour, l: t.logo, p: t.badgeLetter || ''};
 const GW = D.gameweeks;
 const M = [];
-GW.forEach(g => g.matches.forEach(m => M.push({gw: g.gameweek, d: m.date || g.date, gd: g.date, h: m.home, a: m.away, sc: m.score, ff: !!m.forfeit, ph: m.photo || '', cap: m.caption || '', k: g.gameweek + '-' + m.home + '-' + m.away})));
+GW.forEach(g => g.matches.forEach(m => M.push({gw: g.gameweek, d: m.date || g.date, gd: g.date, h: m.home, a: m.away, sc: m.score, ff: !!m.forfeit, ph: m.photo || '', cap: m.caption || '', note: m.note || '', k: g.gameweek + '-' + m.home + '-' + m.away})));
 const res = m => m.sc ? [m.sc[0], m.sc[1], m.ff ? 'ff' : ''] : null;
 // player row: [name, apps, goals, assists, cleanSheets, goals+assists, team]
 const PLAYERS = {}, ALL = [];
@@ -156,6 +156,7 @@ function mrow(m) {
   let x = '';
   if (r && r[2] == 'ff') x = '<div class="note">★ Awarded by forfeit</div>';
   if (!r && past) x = '<div class="note">Played – result to follow</div>';
+  if (m.note) x += `<div class="note">${esc(m.note)}</div>`;
   if (m.d != m.gd) x += `<div class="note">${r || past ? 'Played' : 'Rearranged to'} ${fd(m.d, {weekday: 'long', day: 'numeric', month: 'long'})}</div>`;
   if (m.ph) x += `<button class="mph" data-m="${m.k}"><img src="${m.ph}" alt="" loading="lazy"><span>Match photo</span></button>`;
   return `<div class="m${m.ph ? ' has-ph' : ''}"><button class="t h" data-t="${m.h}">${T[m.h].n} ${crest(m.h, 28)}</button>${mid}<button class="t" data-t="${m.a}">${crest(m.a, 28)} ${T[m.a].n}</button>${x}</div>`;

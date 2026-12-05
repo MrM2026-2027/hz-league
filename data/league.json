@@ -54,7 +54,7 @@
       "matches": [
         { "home": "WYC", "away": "WLI", "score": [6, 1] },
         { "home": "BAS", "away": "WAH", "score": [4, 4] },
-        { "home": "DIN", "away": "HIS", "score": [1, 0], "forfeit": true }
+        { "home": "DIN", "away": "HIS", "score": [0, 0], "note": "Not played. Both clubs withdrew, so it counts as a 0–0 draw." }
       ],
       "bye": "WBO"
     },
