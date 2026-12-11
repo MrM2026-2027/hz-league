@@ -1,6 +1,6 @@
 {
   "season": "2026–27",
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-11",
   "teams": {
     "WYC": {
       "name": "Wycombe Abbey",
@@ -92,9 +92,9 @@
       "gameweek": 5,
       "date": "2026-12-11",
       "matches": [
-        { "home": "WBO", "away": "BAS", "score": null },
-        { "home": "HIS", "away": "WYC", "score": null },
-        { "home": "WAH", "away": "DIN", "score": null }
+        { "home": "WBO", "away": "BAS", "score": [4, 2] },
+        { "home": "HIS", "away": "WYC", "score": [0, 1], "forfeit": true },
+        { "home": "WAH", "away": "DIN", "score": [1, 0], "forfeit": true }
       ],
       "bye": "WLI"
     },
